@@ -1,0 +1,313 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2024-01-01 00:00:00.000000",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "subscription_id",
+  "customer",
+  "subscription_plan",
+  "column_break_4",
+  "subscription_status",
+  "sales_representative",
+  "activation_date",
+  "section_break_terms",
+  "start_date",
+  "end_date",
+  "next_billing_date",
+  "column_break_terms",
+  "billing_frequency",
+  "auto_renewal",
+  "contract_duration_months",
+  "section_break_pricing",
+  "monthly_amount",
+  "total_amount_paid",
+  "outstanding_amount",
+  "column_break_pricing",
+  "discount_applied",
+  "setup_fee_paid",
+  "last_payment_date",
+  "section_break_usage",
+  "current_usage_data_gb",
+  "current_usage_voice_minutes",
+  "current_usage_sms",
+  "column_break_usage",
+  "data_limit_gb",
+  "voice_limit_minutes",
+  "sms_limit",
+  "section_break_device",
+  "primary_device_imei",
+  "device_insurance_active",
+  "section_break_notes",
+  "activation_notes",
+  "cancellation_reason",
+  "internal_notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "subscription_id",
+   "fieldtype": "Data",
+   "label": "Subscription ID",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "subscription_plan",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Subscription Plan",
+   "options": "Subscription Plan",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Active",
+   "fieldname": "subscription_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Draft\nActive\nSuspended\nExpired\nCancelled",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sales_representative",
+   "fieldtype": "Link",
+   "label": "Sales Representative",
+   "options": "User"
+  },
+  {
+   "fieldname": "activation_date",
+   "fieldtype": "Date",
+   "label": "Activation Date"
+  },
+  {
+   "fieldname": "section_break_terms",
+   "fieldtype": "Section Break",
+   "label": "Subscription Terms"
+  },
+  {
+   "default": "Today",
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "End Date"
+  },
+  {
+   "fieldname": "next_billing_date",
+   "fieldtype": "Date",
+   "label": "Next Billing Date"
+  },
+  {
+   "fieldname": "column_break_terms",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "billing_frequency",
+   "fieldtype": "Select",
+   "label": "Billing Frequency",
+   "options": "Monthly\nQuarterly\nAnnually",
+   "read_only": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "auto_renewal",
+   "fieldtype": "Check",
+   "label": "Auto Renewal"
+  },
+  {
+   "fieldname": "contract_duration_months",
+   "fieldtype": "Int",
+   "label": "Contract Duration (Months)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_pricing",
+   "fieldtype": "Section Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "monthly_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Monthly Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_amount_paid",
+   "fieldtype": "Currency",
+   "label": "Total Amount Paid"
+  },
+  {
+   "fieldname": "outstanding_amount",
+   "fieldtype": "Currency",
+   "label": "Outstanding Amount"
+  },
+  {
+   "fieldname": "column_break_pricing",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "discount_applied",
+   "fieldtype": "Percent",
+   "label": "Discount Applied"
+  },
+  {
+   "default": "0",
+   "fieldname": "setup_fee_paid",
+   "fieldtype": "Check",
+   "label": "Setup Fee Paid"
+  },
+  {
+   "fieldname": "last_payment_date",
+   "fieldtype": "Date",
+   "label": "Last Payment Date"
+  },
+  {
+   "fieldname": "section_break_usage",
+   "fieldtype": "Section Break",
+   "label": "Current Usage"
+  },
+  {
+   "fieldname": "current_usage_data_gb",
+   "fieldtype": "Float",
+   "label": "Data Used (GB)"
+  },
+  {
+   "fieldname": "current_usage_voice_minutes",
+   "fieldtype": "Int",
+   "label": "Voice Minutes Used"
+  },
+  {
+   "fieldname": "current_usage_sms",
+   "fieldtype": "Int",
+   "label": "SMS Used"
+  },
+  {
+   "fieldname": "column_break_usage",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "data_limit_gb",
+   "fieldtype": "Float",
+   "label": "Data Limit (GB)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "voice_limit_minutes",
+   "fieldtype": "Int",
+   "label": "Voice Limit (Minutes)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sms_limit",
+   "fieldtype": "Int",
+   "label": "SMS Limit",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_device",
+   "fieldtype": "Section Break",
+   "label": "Device Information"
+  },
+  {
+   "fieldname": "primary_device_imei",
+   "fieldtype": "Data",
+   "label": "Primary Device IMEI"
+  },
+  {
+   "default": "0",
+   "fieldname": "device_insurance_active",
+   "fieldtype": "Check",
+   "label": "Device Insurance Active"
+  },
+  {
+   "fieldname": "section_break_notes",
+   "fieldtype": "Section Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "activation_notes",
+   "fieldtype": "Text",
+   "label": "Activation Notes"
+  },
+  {
+   "fieldname": "cancellation_reason",
+   "fieldtype": "Text",
+   "label": "Cancellation Reason"
+  },
+  {
+   "fieldname": "internal_notes",
+   "fieldtype": "Text",
+   "label": "Internal Notes"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 0,
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Mobile Pro",
+ "name": "Customer Subscription",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Subscription Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales Person",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

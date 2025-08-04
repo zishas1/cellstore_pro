@@ -1,0 +1,296 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2024-01-01 00:00:00.000000",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "plan_id",
+  "plan_name",
+  "plan_type",
+  "column_break_4",
+  "status",
+  "billing_frequency",
+  "auto_renewal",
+  "section_break_services",
+  "description",
+  "features",
+  "section_break_pricing",
+  "monthly_price",
+  "quarterly_price",
+  "annual_price",
+  "column_break_pricing",
+  "setup_fee",
+  "cancellation_fee",
+  "discount_percentage",
+  "section_break_terms",
+  "contract_duration_months",
+  "grace_period_days",
+  "section_break_limits",
+  "data_limit_gb",
+  "voice_minutes",
+  "sms_limit",
+  "column_break_limits",
+  "device_insurance_coverage",
+  "priority_support",
+  "free_repairs_per_year",
+  "section_break_availability",
+  "available_from",
+  "available_until",
+  "max_subscribers",
+  "section_break_notes",
+  "terms_and_conditions",
+  "internal_notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "plan_id",
+   "fieldtype": "Data",
+   "label": "Plan ID",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "plan_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Plan Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "plan_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Plan Type",
+   "options": "Data Plan\nVoice Plan\nDevice Insurance\nMaintenance Contract\nBundle Package\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Active",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Active\nInactive\nDiscontinued",
+   "reqd": 1
+  },
+  {
+   "default": "Monthly",
+   "fieldname": "billing_frequency",
+   "fieldtype": "Select",
+   "label": "Billing Frequency",
+   "options": "Monthly\nQuarterly\nAnnually\nOne-time",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "auto_renewal",
+   "fieldtype": "Check",
+   "label": "Auto Renewal"
+  },
+  {
+   "fieldname": "section_break_services",
+   "fieldtype": "Section Break",
+   "label": "Plan Details"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "features",
+   "fieldtype": "Text Editor",
+   "label": "Features & Benefits"
+  },
+  {
+   "fieldname": "section_break_pricing",
+   "fieldtype": "Section Break",
+   "label": "Pricing"
+  },
+  {
+   "fieldname": "monthly_price",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Monthly Price",
+   "reqd": 1
+  },
+  {
+   "fieldname": "quarterly_price",
+   "fieldtype": "Currency",
+   "label": "Quarterly Price"
+  },
+  {
+   "fieldname": "annual_price",
+   "fieldtype": "Currency",
+   "label": "Annual Price"
+  },
+  {
+   "fieldname": "column_break_pricing",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "setup_fee",
+   "fieldtype": "Currency",
+   "label": "Setup Fee"
+  },
+  {
+   "fieldname": "cancellation_fee",
+   "fieldtype": "Currency",
+   "label": "Cancellation Fee"
+  },
+  {
+   "fieldname": "discount_percentage",
+   "fieldtype": "Percent",
+   "label": "Discount Percentage"
+  },
+  {
+   "fieldname": "section_break_terms",
+   "fieldtype": "Section Break",
+   "label": "Contract Terms"
+  },
+  {
+   "default": "12",
+   "fieldname": "contract_duration_months",
+   "fieldtype": "Int",
+   "label": "Contract Duration (Months)"
+  },
+  {
+   "default": "7",
+   "fieldname": "grace_period_days",
+   "fieldtype": "Int",
+   "label": "Grace Period (Days)"
+  },
+  {
+   "fieldname": "section_break_limits",
+   "fieldtype": "Section Break",
+   "label": "Service Limits"
+  },
+  {
+   "fieldname": "data_limit_gb",
+   "fieldtype": "Float",
+   "label": "Data Limit (GB)"
+  },
+  {
+   "fieldname": "voice_minutes",
+   "fieldtype": "Int",
+   "label": "Voice Minutes"
+  },
+  {
+   "fieldname": "sms_limit",
+   "fieldtype": "Int",
+   "label": "SMS Limit"
+  },
+  {
+   "fieldname": "column_break_limits",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "device_insurance_coverage",
+   "fieldtype": "Currency",
+   "label": "Device Insurance Coverage"
+  },
+  {
+   "default": "0",
+   "fieldname": "priority_support",
+   "fieldtype": "Check",
+   "label": "Priority Support"
+  },
+  {
+   "fieldname": "free_repairs_per_year",
+   "fieldtype": "Int",
+   "label": "Free Repairs Per Year"
+  },
+  {
+   "fieldname": "section_break_availability",
+   "fieldtype": "Section Break",
+   "label": "Availability"
+  },
+  {
+   "fieldname": "available_from",
+   "fieldtype": "Date",
+   "label": "Available From"
+  },
+  {
+   "fieldname": "available_until",
+   "fieldtype": "Date",
+   "label": "Available Until"
+  },
+  {
+   "fieldname": "max_subscribers",
+   "fieldtype": "Int",
+   "label": "Max Subscribers"
+  },
+  {
+   "fieldname": "section_break_notes",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "terms_and_conditions",
+   "fieldtype": "Text Editor",
+   "label": "Terms and Conditions"
+  },
+  {
+   "fieldname": "internal_notes",
+   "fieldtype": "Text",
+   "label": "Internal Notes"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 0,
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Mobile Pro",
+ "name": "Subscription Plan",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Subscription Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales Person",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

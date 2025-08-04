@@ -1,0 +1,287 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2024-01-01 00:00:00.000000",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "rental_id",
+  "customer",
+  "sales_representative",
+  "column_break_4",
+  "rental_start_date",
+  "rental_end_date",
+  "actual_return_date",
+  "rental_status",
+  "section_break_devices",
+  "devices",
+  "section_break_terms",
+  "rental_period_months",
+  "security_deposit",
+  "monthly_rental_fee",
+  "column_break_terms",
+  "late_fee_per_day",
+  "damage_assessment_fee",
+  "early_termination_fee",
+  "section_break_payments",
+  "total_amount_due",
+  "amount_paid",
+  "outstanding_balance",
+  "column_break_payments",
+  "deposit_paid",
+  "deposit_refunded",
+  "next_payment_date",
+  "section_break_conditions",
+  "device_condition_out",
+  "device_condition_in",
+  "damage_notes",
+  "section_break_notes",
+  "rental_agreement_terms",
+  "internal_notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "rental_id",
+   "fieldtype": "Data",
+   "label": "Rental ID",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sales_representative",
+   "fieldtype": "Link",
+   "label": "Sales Representative",
+   "options": "User"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "rental_start_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Rental Start Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rental_end_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Rental End Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "actual_return_date",
+   "fieldtype": "Date",
+   "label": "Actual Return Date"
+  },
+  {
+   "default": "Active",
+   "fieldname": "rental_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Rental Status",
+   "options": "Draft\nActive\nOverdue\nReturned\nDamaged\nLost\nCancelled",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_devices",
+   "fieldtype": "Section Break",
+   "label": "Rented Devices"
+  },
+  {
+   "fieldname": "devices",
+   "fieldtype": "Table",
+   "label": "Devices",
+   "options": "Rental Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_terms",
+   "fieldtype": "Section Break",
+   "label": "Rental Terms"
+  },
+  {
+   "default": "1",
+   "fieldname": "rental_period_months",
+   "fieldtype": "Int",
+   "label": "Rental Period (Months)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "security_deposit",
+   "fieldtype": "Currency",
+   "label": "Security Deposit",
+   "reqd": 1
+  },
+  {
+   "fieldname": "monthly_rental_fee",
+   "fieldtype": "Currency",
+   "label": "Monthly Rental Fee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_terms",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "5.00",
+   "fieldname": "late_fee_per_day",
+   "fieldtype": "Currency",
+   "label": "Late Fee Per Day"
+  },
+  {
+   "fieldname": "damage_assessment_fee",
+   "fieldtype": "Currency",
+   "label": "Damage Assessment Fee"
+  },
+  {
+   "fieldname": "early_termination_fee",
+   "fieldtype": "Currency",
+   "label": "Early Termination Fee"
+  },
+  {
+   "fieldname": "section_break_payments",
+   "fieldtype": "Section Break",
+   "label": "Payment Information"
+  },
+  {
+   "fieldname": "total_amount_due",
+   "fieldtype": "Currency",
+   "label": "Total Amount Due",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_paid",
+   "fieldtype": "Currency",
+   "label": "Amount Paid"
+  },
+  {
+   "fieldname": "outstanding_balance",
+   "fieldtype": "Currency",
+   "label": "Outstanding Balance",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_payments",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "deposit_paid",
+   "fieldtype": "Check",
+   "label": "Deposit Paid"
+  },
+  {
+   "default": "0",
+   "fieldname": "deposit_refunded",
+   "fieldtype": "Check",
+   "label": "Deposit Refunded"
+  },
+  {
+   "fieldname": "next_payment_date",
+   "fieldtype": "Date",
+   "label": "Next Payment Date"
+  },
+  {
+   "fieldname": "section_break_conditions",
+   "fieldtype": "Section Break",
+   "label": "Device Condition"
+  },
+  {
+   "default": "Excellent",
+   "fieldname": "device_condition_out",
+   "fieldtype": "Select",
+   "label": "Condition at Rental",
+   "options": "Excellent\nGood\nFair\nPoor"
+  },
+  {
+   "fieldname": "device_condition_in",
+   "fieldtype": "Select",
+   "label": "Condition at Return",
+   "options": "Excellent\nGood\nFair\nPoor\nDamaged\nNot Returned"
+  },
+  {
+   "fieldname": "damage_notes",
+   "fieldtype": "Text",
+   "label": "Damage Notes"
+  },
+  {
+   "fieldname": "section_break_notes",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "rental_agreement_terms",
+   "fieldtype": "Text Editor",
+   "label": "Rental Agreement Terms"
+  },
+  {
+   "fieldname": "internal_notes",
+   "fieldtype": "Text",
+   "label": "Internal Notes"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 0,
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Mobile Pro",
+ "name": "Device Rental",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Rental Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales Person",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

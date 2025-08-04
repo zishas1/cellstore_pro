@@ -1,0 +1,328 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2024-01-01 00:00:00.000000",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ticket_id",
+  "customer",
+  "contact_person",
+  "column_break_4",
+  "ticket_status",
+  "priority",
+  "category",
+  "assigned_to",
+  "section_break_details",
+  "subject",
+  "description",
+  "attachment",
+  "section_break_device",
+  "related_device_imei",
+  "related_subscription",
+  "related_repair_order",
+  "related_rental",
+  "section_break_tracking",
+  "date_created",
+  "date_assigned",
+  "date_first_response",
+  "column_break_tracking",
+  "date_resolved",
+  "date_closed",
+  "response_time_hours",
+  "resolution_time_hours",
+  "section_break_escalation",
+  "escalation_level",
+  "escalated_to",
+  "escalation_reason",
+  "section_break_resolution",
+  "resolution_summary",
+  "resolution_category",
+  "customer_satisfaction_rating",
+  "section_break_communication",
+  "communication_log",
+  "section_break_notes",
+  "internal_notes",
+  "customer_feedback"
+ ],
+ "fields": [
+  {
+   "fieldname": "ticket_id",
+   "fieldtype": "Data",
+   "label": "Ticket ID",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "contact_person",
+   "fieldtype": "Data",
+   "label": "Contact Person"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Open",
+   "fieldname": "ticket_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Open\nAssigned\nIn Progress\nPending Customer\nEscalated\nResolved\nClosed\nCancelled",
+   "reqd": 1
+  },
+  {
+   "default": "Medium",
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Priority",
+   "options": "Low\nMedium\nHigh\nUrgent\nCritical",
+   "reqd": 1
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Category",
+   "options": "Technical Support\nBilling Inquiry\nDevice Issue\nService Request\nComplaint\nRefund Request\nSubscription Support\nRental Support\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "assigned_to",
+   "fieldtype": "Link",
+   "label": "Assigned To",
+   "options": "User"
+  },
+  {
+   "fieldname": "section_break_details",
+   "fieldtype": "Section Break",
+   "label": "Ticket Details"
+  },
+  {
+   "fieldname": "subject",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Subject",
+   "reqd": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "Description",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "section_break_device",
+   "fieldtype": "Section Break",
+   "label": "Related Information"
+  },
+  {
+   "fieldname": "related_device_imei",
+   "fieldtype": "Data",
+   "label": "Related Device IMEI"
+  },
+  {
+   "fieldname": "related_subscription",
+   "fieldtype": "Link",
+   "label": "Related Subscription",
+   "options": "Customer Subscription"
+  },
+  {
+   "fieldname": "related_repair_order",
+   "fieldtype": "Link",
+   "label": "Related Repair Order",
+   "options": "Device Repair"
+  },
+  {
+   "fieldname": "related_rental",
+   "fieldtype": "Link",
+   "label": "Related Rental",
+   "options": "Device Rental"
+  },
+  {
+   "fieldname": "section_break_tracking",
+   "fieldtype": "Section Break",
+   "label": "Time Tracking"
+  },
+  {
+   "default": "Now",
+   "fieldname": "date_created",
+   "fieldtype": "Datetime",
+   "label": "Date Created",
+   "read_only": 1
+  },
+  {
+   "fieldname": "date_assigned",
+   "fieldtype": "Datetime",
+   "label": "Date Assigned"
+  },
+  {
+   "fieldname": "date_first_response",
+   "fieldtype": "Datetime",
+   "label": "Date First Response"
+  },
+  {
+   "fieldname": "column_break_tracking",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "date_resolved",
+   "fieldtype": "Datetime",
+   "label": "Date Resolved"
+  },
+  {
+   "fieldname": "date_closed",
+   "fieldtype": "Datetime",
+   "label": "Date Closed"
+  },
+  {
+   "fieldname": "response_time_hours",
+   "fieldtype": "Float",
+   "label": "Response Time (Hours)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "resolution_time_hours",
+   "fieldtype": "Float",
+   "label": "Resolution Time (Hours)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_escalation",
+   "fieldtype": "Section Break",
+   "label": "Escalation"
+  },
+  {
+   "default": "Level 1",
+   "fieldname": "escalation_level",
+   "fieldtype": "Select",
+   "label": "Escalation Level",
+   "options": "Level 1\nLevel 2\nLevel 3\nManagement"
+  },
+  {
+   "fieldname": "escalated_to",
+   "fieldtype": "Link",
+   "label": "Escalated To",
+   "options": "User"
+  },
+  {
+   "fieldname": "escalation_reason",
+   "fieldtype": "Text",
+   "label": "Escalation Reason"
+  },
+  {
+   "fieldname": "section_break_resolution",
+   "fieldtype": "Section Break",
+   "label": "Resolution"
+  },
+  {
+   "fieldname": "resolution_summary",
+   "fieldtype": "Text Editor",
+   "label": "Resolution Summary"
+  },
+  {
+   "fieldname": "resolution_category",
+   "fieldtype": "Select",
+   "label": "Resolution Category",
+   "options": "Resolved - Information Provided\nResolved - Issue Fixed\nResolved - Replacement Provided\nResolved - Refund Processed\nResolved - Service Adjusted\nClosed - Duplicate\nClosed - Not Reproducible\nClosed - Customer No Response"
+  },
+  {
+   "fieldname": "customer_satisfaction_rating",
+   "fieldtype": "Select",
+   "label": "Customer Satisfaction",
+   "options": "1 - Very Unsatisfied\n2 - Unsatisfied\n3 - Neutral\n4 - Satisfied\n5 - Very Satisfied"
+  },
+  {
+   "fieldname": "section_break_communication",
+   "fieldtype": "Section Break",
+   "label": "Communication History"
+  },
+  {
+   "fieldname": "communication_log",
+   "fieldtype": "Text Editor",
+   "label": "Communication Log",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_notes",
+   "fieldtype": "Section Break",
+   "label": "Notes & Feedback"
+  },
+  {
+   "fieldname": "internal_notes",
+   "fieldtype": "Text Editor",
+   "label": "Internal Notes"
+  },
+  {
+   "fieldname": "customer_feedback",
+   "fieldtype": "Text",
+   "label": "Customer Feedback"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 0,
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Mobile Pro",
+ "name": "Customer Support Ticket",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Support Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Support Agent",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
